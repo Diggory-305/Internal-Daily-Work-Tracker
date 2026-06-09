@@ -1,0 +1,6 @@
+{
+  "name": "Internal Daily Work Tracker",
+  "description": "Hệ thống nội bộ giúp quản lý, phân công và kiểm soát chất lượng công việc hằng ngày của nhân sự công ty, tự động hóa từ báo cáo Zalo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

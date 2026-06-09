@@ -1,0 +1,214 @@
+{
+  "users": [
+    {
+      "id": "user-admin",
+      "username": "admin",
+      "fullName": "Hệ Thống Admin",
+      "role": "admin",
+      "email": "admin@company.com"
+    },
+    {
+      "id": "user-manager",
+      "username": "manager",
+      "fullName": "Nguyễn Văn Manager",
+      "role": "manager",
+      "email": "manager@company.com"
+    },
+    {
+      "id": "user-khan",
+      "username": "khan",
+      "fullName": "Khan",
+      "role": "staff",
+      "email": "khan@a96agency.com"
+    },
+    {
+      "id": "user-nam",
+      "username": "nam",
+      "fullName": "Nam",
+      "role": "staff",
+      "email": "nam@a96agency.com"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-sao-xanh",
+      "name": "GG ADS Sao Xanh",
+      "code": "SAOXANH_ADS",
+      "description": "Chiến dịch Quảng cáo Google cho Sao Xanh Agency",
+      "createdAt": "2026-06-01T00:00:00Z"
+    },
+    {
+      "id": "proj-a96",
+      "name": "A96 Agency Website",
+      "code": "A96_WEB",
+      "description": "Tối ưu tốc độ tải trang và giao diện cho https://a96agency.com/",
+      "createdAt": "2026-06-02T00:00:00Z"
+    },
+    {
+      "id": "proj-linh-phat",
+      "name": "Quà Tặng Linh Phát SEO",
+      "code": "LINHPHAT_SEO",
+      "description": "Dự án SEO mạng lưới quà tặng",
+      "createdAt": "2026-06-03T00:00:00Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-rec-1780974381265-ario",
+      "title": "Viết bài SEO Web https://quatanglinhphat.com/",
+      "description": "Viết tối thiểu 1 bài chuẩn SEO về quà tặng doanh nghiệp và đăng lên website.",
+      "task_type": "recurring",
+      "status": "todo",
+      "priority": "medium",
+      "assignee_id": "user-khan",
+      "assigner_id": "user-admin",
+      "project_id": null,
+      "related_url": "https://quatanglinhphat.com/",
+      "notes": null,
+      "attachments": [],
+      "start_date": "2026-06-09",
+      "due_date": "2026-06-09",
+      "completed_at": null,
+      "created_at": "2026-06-09T03:06:21.265Z",
+      "updated_at": "2026-06-09T03:06:21.265Z",
+      "last_updated_by": "system",
+      "recurring_task_id": "recurring-3"
+    },
+    {
+      "id": "task-rec-1780974381264-2712",
+      "title": "Lập báo cáo theo dõi GG ADS",
+      "description": "Thống kê chi phí ads và số lượng chuyển đổi đạt được trong ngày.",
+      "task_type": "recurring",
+      "status": "todo",
+      "priority": "medium",
+      "assignee_id": "user-khan",
+      "assigner_id": "user-admin",
+      "project_id": null,
+      "related_url": null,
+      "notes": null,
+      "attachments": [],
+      "start_date": "2026-06-09",
+      "due_date": "2026-06-09",
+      "completed_at": null,
+      "created_at": "2026-06-09T03:06:21.264Z",
+      "updated_at": "2026-06-09T03:06:21.264Z",
+      "last_updated_by": "system",
+      "recurring_task_id": "recurring-2"
+    },
+    {
+      "id": "task-rec-1780974381264-xzvj",
+      "title": "Theo dõi GG ADS Sao Xanh",
+      "description": "Kiểm tra ngân sách, chỉ số CTR, CPC và tối ưu từ khóa tìm kiếm hằng ngày cho chiến dịch.",
+      "task_type": "recurring",
+      "status": "todo",
+      "priority": "medium",
+      "assignee_id": "user-khan",
+      "assigner_id": "user-admin",
+      "project_id": "proj-sao-xanh",
+      "related_url": "https://a96agency.com/",
+      "notes": null,
+      "attachments": [],
+      "start_date": "2026-06-09",
+      "due_date": "2026-06-09",
+      "completed_at": null,
+      "created_at": "2026-06-09T03:06:21.264Z",
+      "updated_at": "2026-06-09T03:06:21.264Z",
+      "last_updated_by": "system",
+      "recurring_task_id": "recurring-1"
+    },
+    {
+      "id": "task-2",
+      "title": "Tối ưu landing page kế toán",
+      "description": "Tối ưu tốc độ tải trang cho tên miền https://tuvanketoanthue.com/",
+      "task_type": "new",
+      "status": "todo",
+      "priority": "high",
+      "assignee_id": "user-khan",
+      "assigner_id": "user-admin",
+      "project_id": null,
+      "related_url": "https://tuvanketoanthue.com/",
+      "notes": null,
+      "attachments": [],
+      "start_date": "2026-06-09",
+      "due_date": "2026-06-09",
+      "completed_at": null,
+      "created_at": "2026-06-09T03:06:21.262Z",
+      "updated_at": "2026-06-09T03:06:21.262Z",
+      "last_updated_by": null,
+      "recurring_task_id": null
+    },
+    {
+      "id": "task-1",
+      "title": "Chỉnh web https://a96agency.com/",
+      "description": "Chỉnh sửa tối ưu hóa thẻ heading, tăng tốc độ và cài đặt công cụ thu thập báo cáo.",
+      "task_type": "new",
+      "status": "doing",
+      "priority": "high",
+      "assignee_id": "user-khan",
+      "assigner_id": "user-manager",
+      "project_id": "proj-a96",
+      "related_url": "https://a96agency.com/",
+      "notes": "Đang tiến hành dọn dẹp các tệp script thừa.",
+      "attachments": [],
+      "start_date": "2026-06-09",
+      "due_date": "2026-06-09",
+      "completed_at": null,
+      "created_at": "2026-06-09T03:06:21.261Z",
+      "updated_at": "2026-06-09T03:06:21.262Z",
+      "last_updated_by": null,
+      "recurring_task_id": null
+    }
+  ],
+  "recurring_tasks": [
+    {
+      "id": "recurring-1",
+      "title": "Theo dõi GG ADS Sao Xanh",
+      "description": "Kiểm tra ngân sách, chỉ số CTR, CPC và tối ưu từ khóa tìm kiếm hằng ngày cho chiến dịch.",
+      "default_assignee_id": "user-khan",
+      "frequency": "daily",
+      "start_date": "2026-06-01",
+      "related_url": "https://a96agency.com/",
+      "is_active": true,
+      "created_at": "2026-06-01T08:00:00Z"
+    },
+    {
+      "id": "recurring-2",
+      "title": "Lập báo cáo theo dõi GG ADS",
+      "description": "Thống kê chi phí ads và số lượng chuyển đổi đạt được trong ngày.",
+      "default_assignee_id": "user-khan",
+      "frequency": "daily",
+      "start_date": "2026-06-01",
+      "related_url": null,
+      "is_active": true,
+      "created_at": "2026-06-01T08:00:00Z"
+    },
+    {
+      "id": "recurring-3",
+      "title": "Viết bài SEO Web https://quatanglinhphat.com/",
+      "description": "Viết tối thiểu 1 bài chuẩn SEO về quà tặng doanh nghiệp và đăng lên website.",
+      "default_assignee_id": "user-khan",
+      "frequency": "daily",
+      "start_date": "2026-06-01",
+      "related_url": "https://quatanglinhphat.com/",
+      "is_active": true,
+      "created_at": "2026-06-01T08:00:00Z"
+    }
+  ],
+  "daily_reports": [],
+  "activity_logs": [
+    {
+      "id": "log-1780974381266-cz13",
+      "user_id": "system",
+      "username": "Hệ Thống",
+      "action": "Tự sinh việc cố định",
+      "details": "Hệ thống tự sinh 3 công việc cố định lặp lại cho ngày 2026-06-09.",
+      "created_at": "2026-06-09T03:06:21.266Z"
+    }
+  ],
+  "passwords": {
+    "user-admin": "a099e5ae783f6437a8d14a9c978e0723:9d33302a977ea9e13dbf88dff1459a65fa95d9f16b3330db56df019220810b6c3ffd1acb30e615de0e472c90dd69d6a35b84c4c25d83b5ea4aa6ea833c01bf66",
+    "user-manager": "e7b20aa78f0ea2010d70bf347f55b15d:e2cf48b94817dbb5643cdc3865e07bd6b9774d01661aae149dfd9b7a275411d803ba54a864c41760f43e48a2074bdc1453f007ccc23902799709e95c8c6fd9b5",
+    "user-khan": "62133bd07f811f8c1a1c4c4d1a9b8725:5715f69db2557ce90e4d5878c1d3ca3e255153a1393e1c86cf8a43051daa106046a1f88aaec5d27ed0d306d77f23f4ab506c72e2475d6a33c5123750efffeef2",
+    "user-nam": "124aa38b87377de40722ac9546f0256f:57fc45ea7164272412d03a583d3adac5bd1d8505eff412eee5f8563df9d58c4c2245081437a49064cd54fb8882b23c0fe2a9a91d9eeed54b28536e2db8607095"
+  }
+}
